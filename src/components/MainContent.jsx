@@ -440,8 +440,8 @@ export default function MainContent() {
       </div>
 
       <div className="controls">
-        <button className="btn"       onClick={() => handleSolve(false)} disabled={isSolving}>Cari Solusi Cepat</button>
-        <button className="btn"       onClick={() => handleSolve(true)}  disabled={isSolving}>Visualisasi</button>
+        <button className="btn"       onClick={() => handleSolve(false)} disabled={isSolving}>Langsung Saja</button>
+        <button className="btn"       onClick={() => handleSolve(true)}  disabled={isSolving}>Visualisasikan</button>
         <button className="btn ghost" onClick={stopSolving}              disabled={!isSolving}>Hentikan</button>
         <button className="btn ghost" onClick={resetBoard}>Kosongkan</button>
       </div>
